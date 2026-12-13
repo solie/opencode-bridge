@@ -1,0 +1,244 @@
+.ocb-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  gap: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.view-content.ocb-root {
+  padding: 0;
+}
+
+.ocb-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  background: var(--background-secondary);
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.ocb-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ocb-title {
+  font-size: var(--font-ui-small);
+  font-weight: 600;
+}
+
+.ocb-status {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+}
+
+.ocb-status.ocb-error {
+  color: var(--text-error);
+}
+
+.ocb-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ocb-select {
+  flex: 1 1 120px;
+  min-width: 0;
+  height: 26px;
+  font-size: var(--font-ui-smaller);
+}
+
+.ocb-btn {
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 6px;
+  font-size: var(--font-ui-smaller);
+  white-space: nowrap;
+}
+
+.ocb-primary {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.ocb-primary:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.ocb-model-row {
+  display: flex;
+}
+
+.ocb-model-select {
+  width: 100%;
+  height: 26px;
+  font-size: var(--font-ui-smaller);
+}
+
+.ocb-messages {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.ocb-msg {
+  padding: 8px 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary-alt);
+}
+
+.ocb-msg.ocb-user {
+  background: var(--background-secondary);
+  border-color: transparent;
+}
+
+.ocb-msg-label {
+  margin-bottom: 4px;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.ocb-msg-body {
+  font-size: var(--font-ui-small);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.ocb-msg-body > :first-child {
+  margin-top: 0;
+}
+
+.ocb-msg-body > :last-child {
+  margin-bottom: 0;
+}
+
+.ocb-msg-body pre {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  overflow-x: auto;
+  font-size: var(--font-smaller);
+}
+
+.ocb-msg-body code {
+  font-size: 0.9em;
+}
+
+.ocb-msg-body table {
+  width: 100%;
+  font-size: var(--font-ui-smaller);
+}
+
+.ocb-empty {
+  margin-top: 24px;
+  text-align: center;
+  color: var(--text-faint);
+  font-size: var(--font-ui-small);
+}
+
+.ocb-footer {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px 10px;
+  background: var(--background-secondary);
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.ocb-input {
+  width: 100%;
+  min-height: 60px;
+  max-height: 200px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  font-family: var(--font-interface);
+  font-size: var(--font-ui-small);
+  line-height: 1.4;
+  resize: vertical;
+}
+
+.ocb-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 1px var(--interactive-accent);
+}
+
+.ocb-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ocb-context {
+  margin-left: auto;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+}
+
+.ocb-file-link {
+  cursor: pointer;
+  text-decoration: underline dotted;
+}
+
+.ocb-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  background: var(--background-secondary);
+}
+
+.ocb-form-title {
+  font-size: var(--font-ui-smaller);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ocb-form-q {
+  font-weight: 600;
+}
+
+.ocb-form-desc {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+
+.ocb-form-options {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ocb-form-option {
+  width: 100%;
+  text-align: left;
+}
+
+.ocb-form-input {
+  width: 100%;
+}

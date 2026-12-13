@@ -1,0 +1,9 @@
+{
+  "id": "opencode-bridge",
+  "name": "OpenCode Bridge",
+  "version": "0.2.0",
+  "minAppVersion": "1.7.2",
+  "description": "Chat with a local OpenCode server (opencode serve) from your vault with local Markdown chat history.",
+  "author": "solie",
+  "isDesktopOnly": true
+}
